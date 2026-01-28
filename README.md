@@ -40,3 +40,22 @@
   </a>
   <a href="https://twitter.com/ks_parth" target="_blank">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
+
+---
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=ParshSharma&style=for-the-badge&color=6366f1&label=Profile+Views" alt="Profile Views" />
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+</div>
+
+---
+
+<div align="center">
+  <h3>⭐ Don't forget to star my repositories if you find them useful!</h3>
+  <p>Made by Shashank Kumar</p>
+</div>
+
+
